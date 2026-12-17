@@ -21,7 +21,7 @@ base64 = "0.23"
 dashmap = "6"
 quick_cache = "0.7"
 fs2 = "0.4"
-notify = "8"
+notify = "9"
 sha2 = { workspace = true }
 rusqlite = { version = "0.43", features = ["bundled", "chrono", "functions"] }
 tracing = "0.1"
